@@ -7,6 +7,7 @@
 
 <br>
 
+<a href="https://juancamilo-portfolio.vercel.app"><img src="./assets/portafolio.svg" height="42" alt="Portafolio" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/juancamilobarrancotejada"><img src="./assets/linkedin.svg" height="42" alt="LinkedIn" /></a>&nbsp;
 <a href="mailto:juancamilobarrancotejada@gmail.com"><img src="./assets/correo.svg" height="42" alt="Correo" /></a>
 
