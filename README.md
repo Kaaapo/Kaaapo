@@ -2,16 +2,19 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/portada-movil.svg" />
-  <img src="./assets/portada.svg" width="100%" alt="Juan Camilo Barranco, Desarrollador Backend Java. Construyo backends en Java rápidos, seguros y bien probados." />
+  <img src="./assets/portada.svg" width="100%" alt="Juan Camilo Barranco Tejada, Desarrollador Backend Java. Construyo backends en Java rápidos, seguros y bien probados." />
 </picture>
 
 <br>
 
 <a href="https://www.linkedin.com/in/juancamilobarrancotejada"><img src="./assets/linkedin.svg" height="42" alt="LinkedIn" /></a>&nbsp;
-<a href="mailto:juancamilobarrancotejada@gmail.com"><img src="./assets/correo.svg" height="42" alt="Correo" /></a>&nbsp;
-<a href="https://dev.inmero.co/taskflow"><img src="./assets/boton-taskflow.svg" height="42" alt="TaskFlow en vivo" /></a>
+<a href="mailto:juancamilobarrancotejada@gmail.com"><img src="./assets/correo.svg" height="42" alt="Correo" /></a>
 
 </div>
+
+<br>
+
+<img src="./assets/ruta-about.svg" height="22" alt="" />
 
 ## Hola, soy Juan Camilo 👋
 
@@ -23,19 +26,9 @@ Me importa que el código se pueda mantener y que aguante. Por eso separo el dom
 - 🎓 Terminando **Ingeniería de Software** en la Universidad Surcolombiana
 - 💬 Español nativo, inglés B1
 
-## Cómo armo un backend
+<br>
 
-<img src="./assets/hexagonal.svg" width="100%" alt="Arquitectura hexagonal: la API REST, los eventos y los procesos entran por los puertos; el dominio queda aislado; la persistencia, la caché y la mensajería salen por adaptadores." />
-
-## Proyecto destacado
-
-<a href="https://dev.inmero.co/taskflow"><img src="./assets/taskflow.svg" width="100%" alt="TaskFlow: gestor de proyectos ágiles open source, al estilo de Jira o Plane." /></a>
-
-Lo construí de punta a punta:
-
-- **API REST** con Java 21, Spring Boot 4, Spring Security, JPA/Hibernate, PostgreSQL y Flyway: Kanban, sprints, retrospectivas, historias de usuario y roles personalizados con permisos granulares.
-- **Seguridad y tiempo real**: refresh tokens JWT rotativos con detección de reuso, rate limiting con Bucket4j, Server-Sent Events, archivos en Cloudflare R2 con URLs firmadas e integración con una GitHub App.
-- **SPA** en React 19 + Vite (TanStack Query, Tailwind CSS, shadcn/ui), con pruebas en Vitest e importación desde Jira, Trello, Linear y Asana. Desplegada con Docker en Dokploy.
+<img src="./assets/ruta-experience.svg" height="22" alt="" />
 
 ## Experiencia
 
@@ -57,6 +50,13 @@ Lo construí de punta a punta:
 - Creé **mocks dinámicos de la API** para que el equipo de frontend pudiera integrarse en paralelo.
 - Aseguré la plataforma con **Spring Security y JWT**, hashing con BCrypt, cifrado AES y **RBAC a nivel de endpoint** que aísla la información entre empresas y usuarios.
 
+Yo hacía el backend y otro equipo hacía el frontend. Así viajaba una consulta entre los dos:
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/flujo-avantech-movil.svg" />
+  <img src="./assets/flujo-avantech.svg" width="100%" alt="Consultar los proyectos, paso a paso: el frontend envía la petición con JWT; Spring Security valida el token y el rol; el microservicio busca primero en Redis; si no está, consulta la base de datos y lo guarda; el frontend recibe el JSON." />
+</picture>
+
 ### Desarrollador Full Stack y QA
 **SIGMA** · Híbrido · `Ene 2023 – Ene 2024`<br>
 *Software de gestión de maquinaria y nómina para trabajadores rurales y de campo.*
@@ -67,6 +67,34 @@ Lo construí de punta a punta:
 - Escribí **pruebas unitarias y de integración** con JUnit 5, Mockito y Testcontainers que cubren toda la capa de dominio.
 - Protegí la información de pagos y empleados con **Spring Security y JWT**, y configuré pipelines **CI/CD con Docker** hasta Dokploy.
 - Construí el frontend con **React y Vite** organizado por dominios de negocio, con una librería propia de componentes en Tailwind CSS y vistas basadas en roles.
+
+Aquí hice los dos lados. Así se calculaba la nómina sin que nadie la pidiera:
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/flujo-sigma-movil.svg" />
+  <img src="./assets/flujo-sigma.svg" width="100%" alt="Calcular la nómina, paso a paso: Spring Batch arranca a la hora programada; lee las horas por bloques; calcula con las reglas del dominio; guarda el resultado; el frontend consulta la nómina y aparece lista." />
+</picture>
+
+<br>
+
+<img src="./assets/ruta-projects.svg" height="22" alt="" />
+
+## Proyecto destacado
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/taskflow-movil.svg" />
+  <img src="./assets/taskflow.svg" width="100%" alt="TaskFlow: gestor de proyectos ágiles open source, al estilo de Jira o Plane." />
+</picture>
+
+Lo construí de punta a punta:
+
+- **API REST** con Java 21, Spring Boot 4, Spring Security, JPA/Hibernate, PostgreSQL y Flyway: Kanban, sprints, retrospectivas, historias de usuario y roles personalizados con permisos granulares.
+- **Seguridad y tiempo real**: refresh tokens JWT rotativos con detección de reuso, rate limiting con Bucket4j, Server-Sent Events, archivos en Cloudflare R2 con URLs firmadas e integración con una GitHub App.
+- **SPA** en React 19 + Vite (TanStack Query, Tailwind CSS, shadcn/ui), con pruebas en Vitest e importación desde Jira, Trello, Linear y Asana. Desplegada con Docker en Dokploy.
+
+<br>
+
+<img src="./assets/ruta-skills.svg" height="22" alt="" />
 
 ## Con qué trabajo
 
@@ -89,6 +117,10 @@ Lo construí de punta a punta:
 | **Frontend y escritorio** | React, Vite, Tailwind CSS, TanStack Query, shadcn/ui, JavaFX |
 | **Metodologías** | Agile/Scrum |
 
+<br>
+
+<img src="./assets/ruta-education.svg" height="22" alt="" />
+
 ## Educación
 
 - **Ingeniería de Software** (pregrado), Universidad Surcolombiana, Neiva · `Grado: ene 2027`
@@ -103,4 +135,7 @@ Lo construí de punta a punta:
 
 <br><br>
 
-<a href="mailto:juancamilobarrancotejada@gmail.com"><img src="./assets/cierre.svg" width="100%" alt="sudo contratar juan-camilo: Permiso concedido. ¿Cuándo empezamos?" /></a>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/cierre-movil.svg" />
+  <img src="./assets/cierre.svg" width="100%" alt="sudo contratar juan-camilo: Permiso concedido. ¿Cuándo empezamos?" />
+</picture>
