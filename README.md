@@ -57,6 +57,8 @@ Yo hacía el backend y otro equipo hacía el frontend. Así viajaba una consulta
   <img src="./assets/flujo-avantech.svg" width="100%" alt="Consultar los proyectos, paso a paso: el frontend envía la petición con JWT; Spring Security valida el token y el rol; el microservicio busca primero en Redis; si no está, consulta la base de datos y lo guarda; el frontend recibe el JSON." />
 </picture>
 
+<sub>Ejemplo simplificado: las rutas, el código y los datos no son los reales.</sub>
+
 ### Desarrollador Full Stack y QA
 **SIGMA** · Híbrido · `Ene 2023 – Ene 2024`<br>
 *Software de gestión de maquinaria y nómina para trabajadores rurales y de campo.*
@@ -74,6 +76,8 @@ Aquí hice los dos lados. Así se calculaba la nómina sin que nadie la pidiera:
   <source media="(max-width: 600px)" srcset="./assets/flujo-sigma-movil.svg" />
   <img src="./assets/flujo-sigma.svg" width="100%" alt="Calcular la nómina, paso a paso: Spring Batch arranca a la hora programada; lee las horas por bloques; calcula con las reglas del dominio; guarda el resultado; el frontend consulta la nómina y aparece lista." />
 </picture>
+
+<sub>Ejemplo simplificado: las rutas, el código y los datos no son los reales.</sub>
 
 <br>
 
